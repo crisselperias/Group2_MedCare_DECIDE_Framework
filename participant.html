@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>MedCare – Participant Background</title>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,600;0,700;1,600&family=Nunito:wght@300;400;500;600;700&display=swap" rel="stylesheet"/>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- SEARCH OVERLAY -->
+<div class="search-overlay" id="searchOverlay">
+  <div class="search-box">
+    <svg class="search-icon-overlay" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" width="20" height="20">
+      <circle cx="11" cy="11" r="7" stroke="currentColor" stroke-width="2"/>
+      <path d="M16.5 16.5L21 21" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+    </svg>
+    <input type="text" id="searchInput" placeholder="Search topics, sections…" autocomplete="off"/>
+    <button class="search-close" id="searchClose" title="Close">
+      <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" width="20" height="20">
+        <path d="M18 6L6 18M6 6l12 12" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+      </svg>
+    </button>
+  </div>
+  <div class="search-results" id="searchResults">
+    <p class="search-hint">Type to search sections…</p>
+  </div>
+</div>
+
+<!-- NAVBAR -->
+<nav id="mainNav">
+  <div class="nav-brand">
+    <div class="nav-icon">
+      <img src="MC_logo.png" alt="MedCare Logo" width="30" height="30" style="object-fit:contain;border-radius:50%;"/>
+    </div>
+    <span class="nav-title">MedCare</span>
+  </div>
+
+  <!-- DESKTOP NAV LINKS -->
+  <ul class="nav-links" id="navLinks">
+    <li><a href="index.html" class="nav-link">Home</a></li>
+    <li><a href="participant.html" class="nav-link active">Participant Background</a></li>
+    <li><a href="decide.html" class="nav-link">DECIDE Framework</a></li>
+    <li><a href="tasks.html" class="nav-link">List of Tasks and Scenario</a></li>
+    <li><a href="results.html" class="nav-link">Result of Usability Test</a></li>
+    <li><a href="prototype.html" class="nav-link">Prototype Improvement</a></li>
+    <li class="nav-more-wrap">
+      <button class="nav-link nav-more-btn" id="moreBtn">
+        More
+        <svg viewBox="0 0 16 16" fill="none" width="14" height="14">
+          <path d="M4 6l4 4 4-4" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+        </svg>
+      </button>
+      <div class="dropdown-menu" id="dropdownMenu">
+        <a href="about.html" class="dropdown-item">About the Study</a>
+        <a href="methodology.html" class="dropdown-item">Methodology</a>
+        <a href="team.html" class="dropdown-item">Team Members</a>
+        <a href="references.html" class="dropdown-item">References</a>
+        <a href="appendix.html" class="dropdown-item">Appendix</a>
+      </div>
+    </li>
+  </ul>
+
+  <div class="nav-actions">
+    <button class="search-btn" id="searchBtn" title="Search">
+      <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" width="20" height="20">
+        <circle cx="11" cy="11" r="7" stroke="currentColor" stroke-width="2"/>
+        <path d="M16.5 16.5L21 21" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+      </svg>
+    </button>
+    <button class="hamburger" id="hamburger" title="Menu">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</nav>
+
+<!-- MOBILE MENU -->
+<div class="mobile-menu" id="mobileMenu">
+  <a href="index.html" class="mobile-link">Home</a>
+  <a href="participant.html" class="mobile-link active">Participant Background</a>
+  <a href="decide.html" class="mobile-link">DECIDE Framework</a>
+  <a href="tasks.html" class="mobile-link">List of Tasks and Scenario</a>
+  <a href="results.html" class="mobile-link">Result of Usability Test</a>
+  <a href="prototype.html" class="mobile-link">Prototype Improvement</a>
+  <div class="mobile-divider"></div>
+  <p class="mobile-section-label">More</p>
+  <a href="about.html" class="mobile-link">About the Study</a>
+  <a href="methodology.html" class="mobile-link">Methodology</a>
+  <a href="team.html" class="mobile-link">Team Members</a>
+  <a href="references.html" class="mobile-link">References</a>
+  <a href="appendix.html" class="mobile-link">Appendix</a>
+</div>
+
+<main>
+  <div class="bg-orb orb1"></div>
+  <div class="bg-orb orb2"></div>
+  <div class="bg-orb orb3"></div>
+
+  <div class="hero-title">
+    <div class="hero-badge">Participant Background</div>
+    <h1>Understanding the patient<br/><em>experience</em></h1>
+    <p class="hero-sub">Learn who the participants are, their goals, and their usability needs from the MedCare portal.</p>
+  </div>
+
+  <!-- Participant Overview -->
+  <section class="page-section">
+    <h2 class="section-heading">Participant Background & Recruitment</h2>
+    <p class="section-text">Understanding who participated in the study and the recruitment strategy used to assemble a representative sample.</p>
+    
+    <div class="content-grid" style="margin-top: 24px;">
+      <div class="content-card">
+        <h3>Target Participant Group</h3>
+        <p>Undergraduate and graduate students, healthcare professionals, and community members from diverse backgrounds including faculty staff and clinical departments across multiple institutions.</p>
+      </div>
+      <div class="content-card">
+        <h3>Digital Experience Levels</h3>
+        <p>Mix of participants with high and low prior experience using patient portals and digital healthcare systems to capture both novice and experienced user perspectives.</p>
+      </div>
+      <div class="content-card">
+        <h3>Key Needs</h3>
+        <p>All participants seeking intuitive navigation, quick access to health information, and clear task flows without requiring extensive technical knowledge.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Recruitment Method -->
+  <section class="page-section">
+    <h2 class="section-heading">Recruitment Strategy</h2>
+    <p class="section-text">How participants were identified and invited to participate in the usability evaluation.</p>
+    
+    <div class="findings-list">
+      <div class="finding-item">
+        <div class="finding-icon">1</div>
+        <div class="finding-content">
+          <h3>Outreach Channels</h3>
+          <p>Recruited via email distribution lists, university networks, staff communication channels, and community partnerships to reach diverse user groups representing the actual MedCare user base.</p>
+        </div>
+      </div>
+      <div class="finding-item">
+        <div class="finding-icon">2</div>
+        <div class="finding-content">
+          <h3>Participant Selection Criteria</h3>
+          <p>Selected one or two participants from different departments/faculties to ensure diverse perspectives. Balance between portal users and non-users to assess both workflows and learning curves.</p>
+        </div>
+      </div>
+      <div class="finding-item">
+        <div class="finding-icon">3</div>
+        <div class="finding-content">
+          <h3>Appointment Scheduling</h3>
+          <p>Participants made appointments at convenient locations including university learning centers, departmental offices, and virtual meeting platforms to reduce barriers to participation.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Participant Characteristics -->
+  <section class="page-section">
+    <h2 class="section-heading">Study Participants (n=6)</h2>
+    <p class="section-text">Summary of the six participants who completed the usability testing sessions.</p>
+    
+    <div style="margin-top: 24px;">
+      <div class="metrics-grid" style="grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 16px;">
+        <div class="metric-card">
+          <div class="metric-value">6</div>
+          <div class="metric-label">Total Participants</div>
+        </div>
+        <div class="metric-card">
+          <div class="metric-value">45 min</div>
+          <div class="metric-label">Session Duration</div>
+        </div>
+        <div class="metric-card">
+          <div class="metric-value">Diverse</div>
+          <div class="metric-label">Age & Background</div>
+        </div>
+      </div>
+    </div>
+
+    <div style="margin-top: 28px;">
+      <h3 style="font-size: 1.05rem; margin-bottom: 16px; color: var(--white);">Participant Demographics</h3>
+      <div class="findings-list">
+        <div class="finding-item">
+          <div class="finding-icon">•</div>
+          <div class="finding-content">
+            <p><strong>Age Range:</strong> 22-60 years old, representing different life stages and technology adoption patterns</p>
+          </div>
+        </div>
+        <div class="finding-item">
+          <div class="finding-icon">•</div>
+          <div class="finding-content">
+            <p><strong>Portal Experience:</strong> Mix of first-time users and experienced portal users to capture learning curve and expertise perspectives</p>
+          </div>
+        </div>
+        <div class="finding-item">
+          <div class="finding-icon">•</div>
+          <div class="finding-content">
+            <p><strong>Occupations:</strong> Healthcare professionals, students, administrative staff, and community members ensuring diverse use case representation</p>
+          </div>
+        </div>
+        <div class="finding-item">
+          <div class="finding-icon">•</div>
+          <div class="finding-content">
+            <p><strong>Digital Literacy:</strong> Ranging from basic to advanced to test accessibility for all skill levels</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="footer-top">
+    <div class="footer-logo">
+      <img src="MC_logo.png" alt="MedCare Logo" width="28" height="28" style="object-fit:contain;opacity:0.45;border-radius:50%;"/>
+      <span class="footer-brand">MedCare System</span>
+    </div>
+    <div class="footer-links">
+      <a href="index.html">Home</a>
+      <a href="decide.html">DECIDE</a>
+      <a href="results.html">Results</a>
+      <a href="team.html">Team</a>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <p class="footer-text">Established by <span class="footer-highlight">Mema</span> · Usability Evaluation Report</p>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>

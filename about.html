@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>MedCare – About the Study</title>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,600;0,700;1,600&family=Nunito:wght@300;400;500;600;700&display=swap" rel="stylesheet"/>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- SEARCH OVERLAY -->
+<div class="search-overlay" id="searchOverlay">
+  <div class="search-box">
+    <svg class="search-icon-overlay" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" width="20" height="20">
+      <circle cx="11" cy="11" r="7" stroke="currentColor" stroke-width="2"/>
+      <path d="M16.5 16.5L21 21" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+    </svg>
+    <input type="text" id="searchInput" placeholder="Search topics, sections…" autocomplete="off"/>
+    <button class="search-close" id="searchClose" title="Close">
+      <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" width="20" height="20">
+        <path d="M18 6L6 18M6 6l12 12" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+      </svg>
+    </button>
+  </div>
+  <div class="search-results" id="searchResults">
+    <p class="search-hint">Type to search sections…</p>
+  </div>
+</div>
+
+<!-- NAVBAR -->
+<nav id="mainNav">
+  <div class="nav-brand">
+    <div class="nav-icon">
+      <img src="MC_logo.png" alt="MedCare Logo" width="30" height="30" style="object-fit:contain;border-radius:50%;"/>
+    </div>
+    <span class="nav-title">MedCare</span>
+  </div>
+
+  <!-- DESKTOP NAV LINKS -->
+  <ul class="nav-links" id="navLinks">
+    <li><a href="index.html" class="nav-link">Home</a></li>
+    <li><a href="participant.html" class="nav-link">Participant Background</a></li>
+    <li><a href="decide.html" class="nav-link">DECIDE Framework</a></li>
+    <li><a href="tasks.html" class="nav-link">List of Tasks and Scenario</a></li>
+    <li><a href="results.html" class="nav-link">Result of Usability Test</a></li>
+    <li><a href="prototype.html" class="nav-link">Prototype Improvement</a></li>
+    <li class="nav-more-wrap">
+      <button class="nav-link nav-more-btn" id="moreBtn">
+        More
+        <svg viewBox="0 0 16 16" fill="none" width="14" height="14">
+          <path d="M4 6l4 4 4-4" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+        </svg>
+      </button>
+      <div class="dropdown-menu" id="dropdownMenu">
+        <a href="about.html" class="dropdown-item">About the Study</a>
+        <a href="methodology.html" class="dropdown-item">Methodology</a>
+        <a href="team.html" class="dropdown-item">Team Members</a>
+        <a href="references.html" class="dropdown-item">References</a>
+        <a href="appendix.html" class="dropdown-item">Appendix</a>
+      </div>
+    </li>
+  </ul>
+
+  <div class="nav-actions">
+    <button class="search-btn" id="searchBtn" title="Search">
+      <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" width="20" height="20">
+        <circle cx="11" cy="11" r="7" stroke="currentColor" stroke-width="2"/>
+        <path d="M16.5 16.5L21 21" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+      </svg>
+    </button>
+    <button class="hamburger" id="hamburger" title="Menu">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</nav>
+
+<!-- MOBILE MENU -->
+<div class="mobile-menu" id="mobileMenu">
+  <a href="index.html" class="mobile-link">Home</a>
+  <a href="participant.html" class="mobile-link">Participant Background</a>
+  <a href="decide.html" class="mobile-link">DECIDE Framework</a>
+  <a href="tasks.html" class="mobile-link">List of Tasks and Scenario</a>
+  <a href="results.html" class="mobile-link">Result of Usability Test</a>
+  <a href="prototype.html" class="mobile-link">Prototype Improvement</a>
+  <div class="mobile-divider"></div>
+  <p class="mobile-section-label">More</p>
+  <a href="about.html" class="mobile-link active">About the Study</a>
+  <a href="methodology.html" class="mobile-link">Methodology</a>
+  <a href="team.html" class="mobile-link">Team Members</a>
+  <a href="references.html" class="mobile-link">References</a>
+  <a href="appendix.html" class="mobile-link">Appendix</a>
+</div>
+
+<main>
+  <div class="bg-orb orb1"></div>
+  <div class="bg-orb orb2"></div>
+  <div class="bg-orb orb3"></div>
+
+  <div class="hero-title">
+    <div class="hero-badge">About the Study</div>
+    <h1>MedCare usability<br/><em>research</em></h1>
+    <p class="hero-sub">Background information about the report, the study goals, and the project context.</p>
+  </div>
+
+  <!-- Study Introduction -->
+  <section class="page-section">
+    <h2 class="section-heading">About the Study</h2>
+    <p class="section-text">Usability Testing for the Improvement of MedCare Patient Portal Application</p>
+    
+    <div class="content-grid" style="margin-top: 24px;">
+      <div class="content-card">
+        <h3>Research Goal</h3>
+        <p>Understand usability strengths and challenges for patient portal interactions across several common tasks including appointment booking, medical records access, and provider communication.</p>
+      </div>
+      <div class="content-card">
+        <h3>Study Scope</h3>
+        <p>Includes moderated task-based testing with 6 participants, observation of real behaviors, direct user feedback, time-on-task metrics, satisfaction ratings, and qualitative insights from think-aloud protocols.</p>
+      </div>
+      <div class="content-card">
+        <h3>Target Outcome</h3>
+        <p>Provide clear, evidence-based recommendations that improve navigation clarity, content accessibility, task success rates, and overall user satisfaction with the MedCare platform.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Primary Goals -->
+  <section class="page-section">
+    <h2 class="section-heading">Primary Research Goals</h2>
+    <p class="section-text">Clear objectives defined at the study outset to guide all research activities and measurement criteria.</p>
+    
+    <div class="findings-list">
+      <div class="finding-item">
+        <div class="finding-icon">1</div>
+        <div class="finding-content">
+          <h3>Assess Usability from Multiple Perspectives</h3>
+          <p>Examine the MedCare portal's effectiveness from the viewpoint of both healthcare providers and patients to ensure the design serves all stakeholder groups.</p>
+        </div>
+      </div>
+      <div class="finding-item">
+        <div class="finding-icon">2</div>
+        <div class="finding-content">
+          <h3>Evaluate Content Presentation</h3>
+          <p>Test effectiveness of information architecture, labeling consistency, visual hierarchy, and clarity of written content to support user understanding.</p>
+        </div>
+      </div>
+      <div class="finding-item">
+        <div class="finding-icon">3</div>
+        <div class="finding-content">
+          <h3>Measure Task Success & Efficiency</h3>
+          <p>Quantify how successfully users complete key workflows and the time required, identifying bottlenecks and opportunities for streamlining.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Study Context -->
+  <section class="page-section">
+    <h2 class="section-heading">Study Context & Importance</h2>
+    <p class="section-text">Why this evaluation matters for MedCare and its users.</p>
+    
+    <div style="background: rgba(90,171,255,0.08); border-left: 4px solid rgba(90,171,255,0.40); border-radius: 12px; padding: 20px; margin-top: 24px;">
+      <p style="color: var(--white-70); line-height: 1.8; margin: 0;">
+        Patient portals are increasingly critical to modern healthcare delivery, enabling users to manage appointments, access medical records, and communicate with care teams. However, poor usability can lead to frustration, lower adoption rates, and reduced patient engagement. This study evaluates the MedCare portal to identify both design strengths and opportunities for improvement, ensuring the platform serves its users effectively across diverse contexts and technical skill levels.
+      </p>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="footer-top">
+    <div class="footer-logo">
+      <img src="MC_logo.png" alt="MedCare Logo" width="28" height="28" style="object-fit:contain;opacity:0.45;border-radius:50%;"/>
+      <span class="footer-brand">MedCare System</span>
+    </div>
+    <div class="footer-links">
+      <a href="index.html">Home</a>
+      <a href="decide.html">DECIDE</a>
+      <a href="results.html">Results</a>
+      <a href="team.html">Team</a>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <p class="footer-text">Established by <span class="footer-highlight">Mema</span> · Usability Evaluation Report</p>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
